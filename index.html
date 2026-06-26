@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students Council - Glorious Polytechnic College</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        crudeNavy: '#0a2240',
+                        crudeBlue: '#fcf8f2',
+                        crudeGold: '#f29222',
+                        crudeSlate: '#f29222'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-students {
+            background: linear-gradient(105deg, rgba(0, 18, 51, 0.98) 42%, rgba(0, 18, 51, 0.88) 48%, rgba(0, 0, 0, 0) 52%), 
+                        url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=1200&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+        @media (max-width: 1024px) {
+            .hero-students {
+                background: linear-gradient(to bottom, rgba(0, 18, 51, 0.96) 100%, rgba(0, 18, 51, 0.85) 100%), 
+                            url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=1200&auto=format&fit=crop');
+            }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- 1. TOP BAR -->
+    <div class="bg-crudeNavy text-gray-300 text-[11px] py-2.5 px-4 md:px-12 flex flex-col md:flex-row justify-between items-center gap-2 border-b border-gray-800">
+        <div class="flex flex-wrap justify-center gap-4 md:gap-6">
+            <span><i class="fas fa-map-marker-alt text-crudeGold mr-1.5"></i>Address: 1928, Mpendae - Zanzibar</span>
+            <span><i class="fas fa-phone-alt text-crudeGold mr-1.5"></i>+255 776 154 343</span>
+            <span><i class="fas fa-envelope text-crudeGold mr-1.5"></i>info@gpc.ac.tz</span>
+        </div>
+        <div class="flex items-center gap-3">
+            <span>Follow Us:</span>
+            <div class="flex gap-2.5 text-xs">
+                <a href="#" class="hover:text-crudeGold"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="hover:text-crudeGold"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="hover:text-crudeGold"><i class="fab fa-x-twitter"></i></a>
+                <a href="#" class="hover:text-crudeGold"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="hover:text-crudeGold"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. NAVBAR -->
+    <header class="bg-white sticky top-0 z-50 shadow-md px-4 md:px-12 py-3 flex justify-between items-center">
+        <div class="flex items-center gap-2">
+            <div class="w-14 h-14 rounded-full p-1 flex items-center justify-center">
+                <div class="w-12 h-12 bg-brandwhite text-white rounded-full flex items-center justify-center font-bold text-xl shadow-md">
+                <img src="./Img/07096f71c73e1ae2a78c8701438970ed_tplv-tiktokx-cropcenter_720_720-removebg-preview.png" alt=""></div>
+            </div>
+            <div>
+                <span class="block font-bold text-xl text-crudeNavy tracking-wider leading-none">GLORIOUS</span>
+                <span class="text-xs text-crudeGold font-semibold tracking-widest">POLYTECHNIC COLLEGE</span>
+            </div>
+        </div>
+        
+         <nav class="hidden lg:flex items-center gap-7 text-[13px] font-bold text-crudeNavy">
+            <a href="index.html" class="text-crudeGold">Home</a>
+            <div class="relative group inline-block">
+             <a href="#" class="hover:text-crudeGold flex items-center gap-1">
+             Meet Glorious <i class="fas fa-chevron-down text-xs"></i>
+             </a>  
+          <div class="absolute hidden group-hover:block bg-white shadow-lg mt-2 rounded w-48 z-50">
+           <a href="#" class="block px-4 py-2 hover:bg-gray-100">About Us</a>
+              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Our Students</a>
+              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Board Members</a>
+              <a href="Our Staff.html" class="block px-4 py-2 hover:bg-gray-100">Our Staff</a>
+              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Members of Department</a>
+              <a href="Honor & Awards.html" class="block px-4 py-2 hover:bg-gray-100">Honors & Awards</a>
+              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Announcemnts</a>
+              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Administration</a>
+              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Student Council</a>
+             </div>
+              </div>
+            <div class="relative group inline-block">
+             <a href="#" class="hover:text-brandOrange flex items-center gap-1">
+             Academic <i class="fas fa-chevron-down text-xs"></i>
+             </a>  
+          <div class="absolute hidden group-hover:block bg-white shadow-lg mt-2 rounded w-48 z-50">
+            <a href="#" class="block px-4 py-2 hover:bg-gray-100">Online Application</a>
+              <a href="programs.html" class="block px-4 py-2 hover:bg-gray-100">Programs</a>
+              <a href="library.html" class="block px-4 py-2 hover:bg-gray-100">library</a>
+              <a href="Area Study.html" class="block px-4 py-2 hover:bg-gray-100">Area of Study</a>
+              <a href="#" class="block px-4 py-2 hover:bg-gray-100">E-learning</a>
+              <a href="#" class="block px-4 py-2 hover:bg-gray-100">Fee Structure</a>
+             </div>
+              </div>
+                <div class="relative group inline-block">
+             <a href="#" class="hover:text-brandOrange flex items-center gap-1">
+             Department <i class="fas fa-chevron-down text-xs"></i>
+             </a>  
+          <div class="absolute hidden group-hover:block bg-white shadow-lg mt-2 rounded w-48 z-50">
+            <a href="Health and Allied.html" class="block px-4 py-2 hover:bg-gray-100">Health and Allied Sciences</a>
+              <a href="Department of BA.html" class="block px-4 py-2 hover:bg-gray-100">Business Management</a>
+              <a href="Department of ICT.html" class="block px-4 py-2 hover:bg-gray-100">Information Communication Technology</a>
+              <a href="VTA$VETA.html" class="block px-4 py-2 hover:bg-gray-100">VETA-VTA Training</a>
+             </div>
+              </div>
+            <a href="#" class="hover:text-brandOrange">Contact</a>
+        </nav>
+
+        <a href="#" class="bg-crudeNavy hover:bg-crudeGold text-white text-xs font-bold uppercase px-5 py-3 rounded flex items-center gap-2 transition-all">
+            E-learning <i class="fas fa-arrow-right"></i>
+        </a>
+         </header>
+    <!-- 3. HERO SECTION -->
+    <section class="hero-students relative text-white py-16 lg:py-24 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
+            <!-- Breadcrumb -->
+                        <h1 class="text-4xl md:text-5xl font-black text-white uppercase tracking-tight mb-1">
+                STUDENTS
+            </h1>
+            <h1 class="text-4xl md:text-5xl font-black text-crudeGold uppercase tracking-tight mb-4">
+                COUNCIL
+            </h1>
+            <h3 class="text-xs md:text-sm font-bold text-white mb-6 tracking-wide">Empowering Student Leadership and Representation</h3>
+            
+            <p class="text-gray-300 text-xs md:text-[13px] leading-relaxed max-w-xl mb-8">
+                The Students Council serves as the official voice of students, promoting leadership, collaboration, academic excellence, and student welfare across the college community.
+            </p>
+
+            <!-- Stats Inline Counter Layout -->
+            <div class="flex flex-wrap gap-6 text-white border-t border-white/10 pt-6 max-w-lg">
+                <div class="flex items-center gap-2">
+                    <div class="text-crudeGold text-lg bg-white/10 w-9 h-9 rounded-xl flex items-center justify-center"><i class="fas fa-users"></i></div>
+                    <div>
+                        <span class="block font-black text-sm leading-none">500+</span>
+                        <span class="text-[9px] text-gray-400 font-medium">Students Represented</span>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2">
+                    <div class="text-crudeGold text-lg bg-white/10 w-9 h-9 rounded-xl flex items-center justify-center"><i class="fas fa-calendar-check"></i></div>
+                    <div>
+                        <span class="block font-black text-sm leading-none">20+</span>
+                        <span class="text-[9px] text-gray-400 font-medium">Events Organized</span>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2">
+                    <div class="text-crudeGold text-lg bg-white/10 w-9 h-9 rounded-xl flex items-center justify-center"><i class="fas fa-handshake"></i></div>
+                    <div>
+                        <span class="block font-black text-sm leading-none">15+</span>
+                        <span class="text-[9px] text-gray-400 font-medium">Clubs & Associations</span>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2">
+                    <div class="text-crudeGold text-lg bg-white/10 w-9 h-9 rounded-xl flex items-center justify-center"><i class="fas fa-smile"></i></div>
+                    <div>
+                        <span class="block font-black text-sm leading-none">95%</span>
+                        <span class="text-[9px] text-gray-400 font-medium">Student Satisfaction</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Badge Style from u.png -->
+        <div class="absolute right-12 bottom-8 hidden lg:flex flex-col items-center justify-center bg-transparent border-4 border-dashed border-crudeGold/60 rounded-full w-32 h-32 text-center p-2 transform rotate-12">
+            <div class="bg-crudeNavy/90 w-full h-full rounded-full flex flex-col items-center justify-center text-white border border-crudeGold">
+                <i class="fas fa-star text-crudeGold text-xs mb-1"></i>
+                <span class="text-[9px] uppercase font-black tracking-tighter text-gray-300">Student</span>
+                <span class="text-[10px] uppercase font-black tracking-widest text-crudeGold -mt-1">Leadership</span>
+                <span class="text-xs font-black mt-0.5">2026</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. COUNCIL LEADERSHIP 2026 -->
+    <section class="max-w-7xl mx-auto px-6 md:px-12 py-12">
+        <div class="mb-8">
+            <h2 class="text-base font-black text-crudeNavy uppercase tracking-wider border-b-2 border-slate-200 pb-2">COUNCIL LEADERSHIP 2026</h2>
+        </div>
+
+        <!-- 8 Leaders Grid Grid Responsive Layout -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-4">
+            
+            <!-- Leader 1: President -->
+            <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-3 text-center flex flex-col justify-between h-full">
+                <div>
+                    <div class="w-full h-32 rounded-xl bg-slate-100 overflow-hidden mb-3">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=150" class="w-full h-full object-cover">
+                    </div>
+                    <span class="text-[9px] font-bold text-crudeNavy-600 uppercase tracking-wide block">President</span>
+                    <h4 class="font-black text-xs text-crudeNavy mt-0.5">Amina Juma</h4>
+                </div>
+                <p class="text-[10px] text-gray-400 mt-2 leading-tight">Leading with vision and integrity.</p>
+            </div>
+
+            <!-- Leader 2: Vice President -->
+            <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-3 text-center flex flex-col justify-between h-full">
+                <div>
+                    <div class="w-full h-32 rounded-xl bg-slate-100 overflow-hidden mb-3">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150" class="w-full h-full object-cover">
+                    </div>
+                    <span class="text-[9px] font-bold text-crudeNavy-600 uppercase tracking-wide block">Vice President</span>
+                    <h4 class="font-black text-xs text-crudeNavy mt-0.5">Daniel Magoha</h4>
+                </div>
+                <p class="text-[10px] text-gray-400 mt-2 leading-tight">Supporting leadership and student initiatives.</p>
+            </div>
+
+            <!-- Leader 3: Secretary General -->
+            <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-3 text-center flex flex-col justify-between h-full">
+                <div>
+                    <div class="w-full h-32 rounded-xl bg-slate-100 overflow-hidden mb-3">
+                        <img src="https://images.unsplash.com/photo-1567532939604-b6b5b0db2604?q=80&w=150" class="w-full h-full object-cover">
+                    </div>
+                    <span class="text-[9px] font-bold text-crudeNavy-600 uppercase tracking-wide block">Secretary General</span>
+                    <h4 class="font-black text-xs text-crudeNavy mt-0.5">Neema Salum</h4>
+                </div>
+                <p class="text-[10px] text-gray-400 mt-2 leading-tight">Organizing, communicating and keeping records.</p>
+            </div>
+
+            <!-- Leader 4: Treasurer -->
+            <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-3 text-center flex flex-col justify-between h-full">
+                <div>
+                    <div class="w-full h-32 rounded-xl bg-slate-100 overflow-hidden mb-3">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=150" class="w-full h-full object-cover">
+                    </div>
+                    <span class="text-[9px] font-bold text-crudeNavy-600 uppercase tracking-wide block">Treasurer</span>
+                    <h4 class="font-black text-xs text-crudeNavy mt-0.5">Kelvin Mwita</h4>
+                </div>
+                <p class="text-[10px] text-gray-400 mt-2 leading-tight">Managing council finances responsibly.</p>
+            </div>
+
+            <!-- Leader 5: Academic Affairs -->
+            <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-3 text-center flex flex-col justify-between h-full">
+                <div>
+                    <div class="w-full h-32 rounded-xl bg-slate-100 overflow-hidden mb-3">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=150" class="w-full h-full object-cover">
+                    </div>
+                    <span class="text-[9px] font-bold text-crudeNavy uppercase tracking-wide block font-extrabold">Academic Affairs Officer</span>
+                    <h4 class="font-black text-xs text-crudeNavy mt-0.5">Grace Mollel</h4>
+                </div>
+                <p class="text-[10px] text-gray-400 mt-2 leading-tight">Promoting academic excellence.</p>
+            </div>
+
+            <!-- Leader 6: Welfare Officer -->
+            <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-3 text-center flex flex-col justify-between h-full">
+                <div>
+                    <div class="w-full h-32 rounded-xl bg-slate-100 overflow-hidden mb-3">
+                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=150" class="w-full h-full object-cover">
+                    </div>
+                    <span class="text-[9px] font-bold text-crudeNavy-600 uppercase tracking-wide block">Welfare Officer</span>
+                    <h4 class="font-black text-xs text-crudeNavy mt-0.5">Baraka Rashid</h4>
+                </div>
+                <p class="text-[10px] text-gray-400 mt-2 leading-tight">Championing student welfare and support.</p>
+            </div>
+
+            <!-- Leader 7: Sports & Entertainment -->
+            <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-3 text-center flex flex-col justify-between h-full">
+                <div>
+                    <div class="w-full h-32 rounded-xl bg-slate-100 overflow-hidden mb-3">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=150" class="w-full h-full object-cover">
+                    </div>
+                    <span class="text-[9px] font-bold text-crudeNavy uppercase tracking-wide block font-extrabold">Sports & Ent. Officer</span>
+                    <h4 class="font-black text-xs text-crudeNavy mt-0.5">Tony Michael</h4>
+                </div>
+                <p class="text-[10px] text-gray-400 mt-2 leading-tight">Promoting sports, talent and student engagement.</p>
+            </div>
+
+            <!-- Leader 8: Gender & Special Needs -->
+            <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-3 text-center flex flex-col justify-between h-full">
+                <div>
+                    <div class="w-full h-32 rounded-xl bg-slate-100 overflow-hidden mb-3">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=150" class="w-full h-full object-cover">
+                    </div>
+                    <span class="text-[9px] font-bold text-crudeNavy uppercase tracking-wide block font-extrabold">Gender & Special Officer</span>
+                    <h4 class="font-black text-xs text-crudeNavy mt-0.5">Rehema Said</h4>
+                </div>
+                <p class="text-[10px] text-gray-400 mt-2 leading-tight">Advocating equality, inclusion and support.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 5. THREE COLUMN MIDDLE CARDS SECTION -->
+    <section class="max-w-7xl mx-auto px-6 md:px-12 py-6 grid grid-cols-1 lg:grid-cols-3 gap-6">
+        
+        <!-- Left Block: Our Responsibilities -->
+        <div class="bg-white border border-slate-100 shadow-sm rounded-2xl p-6 flex flex-col justify-between relative overflow-hidden">
+            <div>
+                <h3 class="font-black text-sm text-crudeNavy uppercase tracking-wider mb-4 border-b border-slate-100 pb-2">OUR RESPONSIBILITIES</h3>
+                <ul class="space-y-3 text-[11px] text-slate-600 font-semibold">
+                    <li class="flex items-start gap-2.5"><i class="fas fa-circle-check text-amber-500 mt-0.5"></i> Represent student interests and concerns</li>
+                    <li class="flex items-start gap-2.5"><i class="fas fa-circle-check text-amber-500 mt-0.5"></i> Promote student welfare and well-being</li>
+                    <li class="flex items-start gap-2.5"><i class="fas fa-circle-check text-amber-500 mt-0.5"></i> Organize academic and co-curricular activities</li>
+                    <li class="flex items-start gap-2.5"><i class="fas fa-circle-check text-amber-500 mt-0.5"></i> Coordinate sports and cultural events</li>
+                    <li class="flex items-start gap-2.5"><i class="fas fa-circle-check text-amber-500 mt-0.5"></i> Support community outreach programs</li>
+                    <li class="flex items-start gap-2.5"><i class="fas fa-circle-check text-amber-500 mt-0.5"></i> Strengthen communication between students and college management</li>
+                    <li class="flex items-start gap-2.5"><i class="fas fa-circle-check text-amber-500 mt-0.5"></i> Foster leadership, unity and teamwork</li>
+                </ul>
+            </div>
+            <!-- Subdued illustration accent at bottom -->
+            <div class="absolute bottom-2 right-2 text-slate-100/40 text-6xl pointer-events-none"><i class="fas fa-users-rectangle"></i></div>
+        </div>
+
+        <!-- Middle Block: Student Activities (Navy Dark Layout) -->
+        <div class="bg-crudeNavy text-white shadow-sm rounded-2xl p-6">
+            <h3 class="font-black text-sm text-white uppercase tracking-wider mb-5 border-b border-white/10 pb-2">STUDENT ACTIVITIES</h3>
+            
+            <div class="grid grid-cols-2 gap-x-4 gap-y-6">
+                <!-- Activity 1 -->
+                <div class="flex items-start gap-2.5">
+                    <div class="text-crudeGold text-base mt-0.5"><i class="fas fa-chalkboard-user"></i></div>
+                    <div>
+                        <h4 class="font-black text-[11px] tracking-wide text-gray-200">Leadership</h4>
+                        <span class="text-[9px] text-gray-400 block -mt-0.5">Workshops</span>
+                    </div>
+                </div>
+                <!-- Activity 2 -->
+                <div class="flex items-start gap-2.5">
+                    <div class="text-crudeGold text-base mt-0.5"><i class="fas fa-hand-holding-heart"></i></div>
+                    <div>
+                        <h4 class="font-black text-[11px] tracking-wide text-gray-200">Community</h4>
+                        <span class="text-[9px] text-gray-400 block -mt-0.5">Service</span>
+                    </div>
+                </div>
+                <!-- Activity 3 -->
+                <div class="flex items-start gap-2.5">
+                    <div class="text-crudeGold text-base mt-0.5"><i class="fas fa-comments"></i></div>
+                    <div>
+                        <h4 class="font-black text-[11px] tracking-wide text-gray-200">Debate</h4>
+                        <span class="text-[9px] text-gray-400 block -mt-0.5">Competitions</span>
+                    </div>
+                </div>
+                <!-- Activity 4 -->
+                <div class="flex items-start gap-2.5">
+                    <div class="text-crudeGold text-base mt-0.5"><i class="fas fa-lightbulb"></i></div>
+                    <div>
+                        <h4 class="font-black text-[11px] tracking-wide text-gray-200">Innovation</h4>
+                        <span class="text-[9px] text-gray-400 block -mt-0.5">Challenges</span>
+                    </div>
+                </div>
+                <!-- Activity 5 -->
+                <div class="flex items-start gap-2.5">
+                    <div class="text-crudeGold text-base mt-0.5"><i class="fas fa-trophy"></i></div>
+                    <div>
+                        <h4 class="font-black text-[11px] tracking-wide text-gray-200">Sports</h4>
+                        <span class="text-[9px] text-gray-400 block -mt-0.5">Tournaments</span>
+                    </div>
+                </div>
+                <!-- Activity 6 -->
+                <div class="flex items-start gap-2.5">
+                    <div class="text-crudeGold text-base mt-0.5"><i class="fas fa-graduation-cap"></i></div>
+                    <div>
+                        <h4 class="font-black text-[11px] tracking-wide text-gray-200">Career</h4>
+                        <span class="text-[9px] text-gray-400 block -mt-0.5">Dev Seminars</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Block: Council Achievements 2026 -->
+        <div class="bg-white border border-slate-100 shadow-sm rounded-2xl p-6">
+            <h3 class="font-black text-sm text-crudeNavy uppercase tracking-wider mb-4 border-b border-slate-100 pb-2">COUNCIL ACHIEVEMENTS 2026</h3>
+            
+            <div class="grid grid-cols-2 gap-3">
+                <!-- Stat Card 1 -->
+                <div class="border border-slate-100 p-3 rounded-xl flex items-center gap-2">
+                    <div class="text-blue-600 text-base"><i class="fas fa-users" style="color: #f29222;"></i></div>
+                    <div>
+                        <span class="block font-black text-xs text-crudeNavy">500+</span>
+                        <span class="text-[9px] text-gray-400 font-bold block">Students</span>
+                    </div>
+                </div>
+                <!-- Stat Card 2 -->
+                <div class="border border-slate-100 p-3 rounded-xl flex items-center gap-2">
+                    <div class="text-amber-500 text-base"><i class="fas fa-calendar-days"></i></div>
+                    <div>
+                        <span class="block font-black text-xs text-crudeNavy">20+</span>
+                        <span class="text-[9px] text-gray-400 font-bold block">Events</span>
+                    </div>
+                </div>
+                <!-- Stat Card 3 -->
+                <div class="border border-slate-100 p-3 rounded-xl flex items-center gap-2">
+                    <div class="text-emerald-600 text-base"><i class="fas fa-award" style="color: #f29222;"></i></div>
+                    <div>
+                        <span class="block font-black text-xs text-crudeNavy">15+</span>
+                        <span class="text-[9px] text-gray-400 font-bold block">Clubs Supported</span>
+                    </div>
+                </div>
+                <!-- Stat Card 4 -->
+                <div class="border border-slate-100 p-3 rounded-xl flex items-center gap-2">
+                    <div class="text-indigo-600 text-base"><i class="fas fa-smile-beam" style="color: #f29222;"></i></div>
+                    <div>
+                        <span class="block font-black text-xs text-crudeNavy">95%</span>
+                        <span class="text-[9px] text-gray-400 font-bold block">Satisfaction</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- 6. LOWER THREE COLUMN SECTION -->
+    <section class="max-w-7xl mx-auto px-6 md:px-12 py-6 grid grid-cols-1 lg:grid-cols-3 gap-6 items-start">
+        
+        <!-- Left Block: Student Clubs & Associations -->
+        <div class="bg-white border border-slate-100 shadow-sm rounded-2xl p-5 flex flex-col justify-between h-full">
+            <div>
+                <h3 class="font-black text-sm text-crudeNavy uppercase tracking-wider mb-4 border-b border-slate-100 pb-2">STUDENT CLUBS & ASSOCIATIONS</h3>
+                
+                <div class="grid grid-cols-12 gap-3 items-center">
+                    <div class="col-span-7 space-y-2 text-[11px] text-slate-600 font-bold">
+                        <div class="flex items-center gap-2"><i class="fas fa-laptop text-crudeBlue"></i> ICT Club</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-heart-pulse text-crudeBlue"></i> Health Sciences Club</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-lightbulb text-crudeBlue"></i> Entrepreneurship Club</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-comments text-crudeBlue"></i> Debate Club</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-football text-crudeBlue"></i> Sports Club</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-users text-crudeBlue"></i> Community Dev Club</div>
+                    </div>
+                    <div class="col-span-5 h-28 rounded-xl bg-slate-100 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?q=80&w=150" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Middle Block: Upcoming Events -->
+        <div class="bg-white border border-slate-100 shadow-sm rounded-2xl p-5 flex flex-col justify-between h-full">
+            <div>
+                <h3 class="font-black text-sm text-crudeNavy uppercase tracking-wider mb-4 border-b border-slate-100 pb-2">UPCOMING EVENTS</h3>
+                
+                <div class="space-y-3">
+                    <!-- Event 1 -->
+                    <div class="flex items-center justify-between border-b border-slate-50 pb-2 last:border-0">
+                        <div class="flex items-center gap-3">
+                            <div class="bg-crudeNavy text-white rounded-lg p-1.5 w-10 h-10 flex flex-col items-center justify-center text-center shrink-0">
+                                <span class="text-[9px] uppercase font-bold leading-none">Jun</span>
+                                <span class="text-xs font-black leading-none mt-0.5">10</span>
+                            </div>
+                            <div>
+                                <h4 class="font-black text-[11px] text-crudeNavy leading-tight">Orientation Week</h4>
+                                <span class="text-[9px] text-gray-400 block font-medium">10 - 14 June, 2026</span>
+                            </div>
+                        </div>
+                        <div class="text-slate-300 text-xs"><i class="fas fa-chevron-right"></i></div>
+                    </div>
+                    <!-- Event 2 -->
+                    <div class="flex items-center justify-between border-b border-slate-50 pb-2 last:border-0">
+                        <div class="flex items-center gap-3">
+                            <div class="bg-crudeNavy text-white rounded-lg p-1.5 w-10 h-10 flex flex-col items-center justify-center text-center shrink-0">
+                                <span class="text-[9px] uppercase font-bold leading-none">Jul</span>
+                                <span class="text-xs font-black leading-none mt-0.5">20</span>
+                            </div>
+                            <div>
+                                <h4 class="font-black text-[11px] text-crudeNavy leading-tight">Students Leadership Summit</h4>
+                                <span class="text-[9px] text-gray-400 block font-medium">20 - 22 July, 2026</span>
+                            </div>
+                        </div>
+                        <div class="text-slate-300 text-xs"><i class="fas fa-chevron-right"></i></div>
+                    </div>
+                    <!-- Event 3 -->
+                    <div class="flex items-center justify-between border-b border-slate-50 pb-2 last:border-0">
+                        <div class="flex items-center gap-3">
+                            <div class="bg-crudeNavy text-white rounded-lg p-1.5 w-10 h-10 flex flex-col items-center justify-center text-center shrink-0">
+                                <span class="text-[9px] uppercase font-bold layout-none">Aug</span>
+                                <span class="text-xs font-black leading-none mt-0.5">15</span>
+                            </div>
+                            <div>
+                                <h4 class="font-black text-[11px] text-crudeNavy leading-tight">Annual Sports Day</h4>
+                                <span class="text-[9px] text-gray-400 block font-medium">15 August, 2026</span>
+                            </div>
+                        </div>
+                        <div class="text-slate-300 text-xs"><i class="fas fa-chevron-right"></i></div>
+                    </div>
+                    <!-- Event 4 -->
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                            <div class="bg-crudeNavy text-white rounded-lg p-1.5 w-10 h-10 flex flex-col items-center justify-center text-center shrink-0">
+                                <span class="text-[9px] uppercase font-bold leading-none">Sep</span>
+                                <span class="text-xs font-black leading-none mt-0.5">25</span>
+                            </div>
+                            <div>
+                                <h4 class="font-black text-[11px] text-crudeNavy leading-tight">Innovation & Technology Expo</h4>
+                                <span class="text-[9px] text-gray-400 block font-medium">25 - 26 September, 2026</span>
+                            </div>
+                        </div>
+                        <div class="text-slate-300 text-xs"><i class="fas fa-chevron-right"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-4 text-center">
+                <a href="#" class="inline-flex items-center gap-2 text-[10px] font-black border border-slate-200 rounded-lg px-4 py-1.5 hover:bg-slate-50 text-crudeNavy transition-all">
+                    View All Events <i class="fas fa-arrow-right text-[9px] text-crudeGold"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Right Block: Message from the Council -->
+        <div class="bg-[#fffcf4] border border-amber-100 shadow-sm rounded-2xl p-5 flex flex-col justify-between h-full relative">
+            <div>
+                <h3 class="font-black text-sm text-crudeNavy uppercase tracking-wider mb-4 border-b border-amber-100 pb-2">MESSAGE FROM THE STUDENTS COUNCIL</h3>
+                
+                <span class="text-amber-400 text-3xl font-serif block -mb-2">“</span>
+                <p class="text-[11px] text-slate-600 leading-relaxed italic font-medium">
+                    We are committed to building a united, vibrant and empowered student community. Together, we can achieve more, inspire change and create a better tomorrow.
+                </p>
+                <p class="text-[11px] text-slate-600 font-bold mt-3">Let's lead, serve and make a difference!</p>
+            </div>
+            <div class="mt-4 pt-2 border-t border-amber-100/50 flex justify-between items-center">
+                <span class="text-[10px] font-black text-amber-600">— Students Council 2026</span>
+                <div class="text-slate-200 text-2xl"><i class="fas fa-users"></i></div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- 7. CTA JOIN BANNER -->
+    <section class="max-w-7xl mx-auto px-6 md:px-12 py-4">
+        <div class="bg-crudeNavy text-white p-6 rounded-2xl flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-3 text-center sm:text-left flex-col sm:flex-row">
+                <div class="w-10 h-10 bg-amber-500/20 text-crudeGold rounded-full flex items-center justify-center text-lg"><i class="fas fa-hands-holding"></i></div>
+                <div>
+                    <h4 class="font-black text-sm">BE PART OF THE CHANGE</h4>
+                    <p class="text-[10px] text-gray-400 mt-0.5">Join hands with the Students Council and be a voice for change, leadership and positive impact in our college community.</p>
+                </div>
+            </div>
+            <a href="#" class="bg-crudeGold hover:bg-white text-crudeNavy font-extrabold text-xs px-5 py-2.5 rounded-xl flex items-center gap-2 transition-all shrink-0 shadow-sm">
+                Join Student Leadership <i class="fas fa-arrow-right text-[10px]"></i>
+            </a>
+        </div>
+    </section>
+    <footer class="bg-crudeNavy text-gray-400 text-xs pt-16 pb-6 px-6 md:px-12 border-t border-gray-900 mt-12">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+            <div>
+                <div class="flex items-center gap-2 mb-4 text-white">
+                    <div class="w-8 h-8 bg-brandOrange text-white rounded-full flex items-center justify-center font-bold text-md"><img src="Img/07096f71c73e1ae2a78c8701438970ed~tplv-tiktokx-cropcenter_720_720.jpg" alt=""></div>
+                    <span class="font-bold text-base tracking-wider">Mission</span>
+                </div>
+                <p class="leading-relaxed">Create and deliver exceptional learning experiences that advance practice and transform 
+                    care to strive for equitable access, quality education and promotion of lifelong learning for all.
+                     </p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold text-sm mb-4 border-l-2 border-crudeGold pl-2">Quick Links</h4>
+                <ul class="space-y-2">
+                    <li><a href="index.html" class="hover:text-white transition-all">Home</a></li>
+                    <li><a href="#" class="hover:text-white transition-all">Glorious Academy</a></li>
+                    <li><a href="#" class="hover:text-white transition-all">Online Application</a></li>
+                    <li><a href="#" class="hover:text-white transition-all">Staff Mail</a></li>
+                    <li><a href="#" class="hover:text-white transition-all">E-Learning</a></li>
+                    <li><a href="#" class="hover:text-white transition-all">E-resources</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold text-sm mb-4 border-l-2 border-crudeGold  pl-2">Vision</h4>
+                <p>To be the training institution of excellence in East Africa and beyond.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold text-sm mb-4 border-l-2 border-crudeGold pl-2">Contact Us</h4>
+                <ul class="space-y-2">
+                    <li><i class="fas fa-map-marker-alt mr-2 text-crudeGold"></i> 1928, Mpendae - Zanzibar</li>
+                    <li><i class="fas fa-phone-alt mr-2 text-crudeGold"></i> +255 776 154 343</li>
+                    <li><i class="fas fa-envelope mr-2 text-crudeGold"></i> info@gpc.ac.tz</li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto pt-6 border-t border-gray-800 flex flex-col sm:flex-row justify-between items-center gap-4 text-gray-500 text-[11px]">
+            <p>&copy; 2027 Glorious Glorious Polytechnic College. All Rights Reserved.</p>
+            <p>Designed with <i class="fas fa-heart text-red-500"></i> by Glorious Ostexs</p>
+        </div>
+    </footer>
+
+    <!-- 8. FOOTER SECTION -->
+    Students Council
+</body>
+</html>
